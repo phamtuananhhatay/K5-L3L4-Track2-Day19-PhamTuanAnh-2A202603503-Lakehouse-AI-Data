@@ -160,7 +160,7 @@ Khi thiết lập môi trường ban đầu, lệnh `python` mặc định trỏ
 
 **Tổng hợp tự đánh giá kỹ thuật:** **100/100 điểm chính + 5/5 bonus** (đối chiếu theo hành vi kiểm thử của [RUBRIC.md](../../docs/RUBRIC.md)).
 
-**Sử dụng công cụ AI và tự kiểm chứng:** Trong quá trình làm bài, công cụ AI (`OpenAI Codex` và `Google Antigravity`) được sử dụng để hỗ trợ thiết lập môi trường, gợi ý/triển khai các hàm `TODO 1–7` trong `lab/src/template.py`, chạy kiểm thử lưu log và chỉnh sửa trình bày báo cáo. Toàn bộ mã nguồn, số liệu và đường dẫn bằng chứng đã được kiểm tra đối chiếu lại với `check_frozen.py` (`17/17` file khóa nguyên vẹn), `run_manifest.json` và các log thực tế trong `lab/results/` để nắm rõ luồng hoạt động của từng milestone.
+**Sử dụng công cụ AI và tự kiểm chứng:** Trong quá trình làm bài, công cụ AI (`OpenAI Codex` và `Google Antigravity`) được sử dụng để hỗ trợ thiết lập môi trường, gợi ý/triển khai các hàm `TODO 1–7` trong `lab/src/template.py`. Toàn bộ mã nguồn, số liệu và đường dẫn bằng chứng đã được kiểm tra đối chiếu lại với `check_frozen.py` (`17/17` file khóa nguyên vẹn), `run_manifest.json` và các log thực tế trong `lab/results/` để nắm rõ luồng hoạt động của từng milestone.
 
 ## 7. Tài liệu tham khảo
 
